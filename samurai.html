@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Samurai Chronicle</title>
+<style>
+  body {
+    font-family: "Times New Roman", Times, serif;
+    background-color: #f4f1ea;
+    color: #1a1a1a;
+    margin: 0;
+    padding: 0;
+  }
+
+  header {
+    text-align: center;
+    border-bottom: 3px double #000;
+    padding: 20px;
+    background-color: #f9f7f3;
+  }
+
+  header h1 {
+    font-size: 3em;
+    letter-spacing: 2px;
+    margin: 0;
+    text-transform: uppercase;
+  }
+
+  header p {
+    font-style: italic;
+    margin-top: 5px;
+  }
+
+  main {
+    column-count: 3;
+    column-gap: 40px;
+    padding: 40px;
+  }
+
+  article {
+    break-inside: avoid;
+    margin-bottom: 30px;
+  }
+
+  h2 {
+    border-bottom: 1px solid #000;
+    font-size: 1.5em;
+    text-transform: uppercase;
+  }
+
+  p {
+    text-align: justify;
+    line-height: 1.6;
+  }
+
+  /* Default image style */
+  img {
+    display: block;
+    border: 1px solid #000;
+    margin: 0 auto 10px auto;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+    object-fit: cover;
+  }
+
+  /* Individual image sizes */
+  #samuraiImage1 {
+    width: 95%;
+    height: 320px;
+  }
+
+  #samuraiImage2 {
+    width: 90%;
+    height: 250px;
+  }
+
+  #samuraiImage3 {
+    width: 85%;
+    height: 340px;
+  }
+
+  #samuraiImage4 {
+    width: 90%;
+    height: 300px;
+  }
+
+  #samuraiImage5 {
+    width: 95%;
+    height: 330px;
+  }
+
+  /* Overlay for zoomed image */
+  .overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.8);
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+  }
+
+  .overlay img {
+    width: 80%;
+    max-width: 900px;
+    border: 3px solid #fff;
+    box-shadow: 0 0 20px rgba(255,255,255,0.4);
+    transition: transform 0.3s ease;
+  }
+
+  footer {
+    text-align: center;
+    border-top: 3px double #000;
+    padding: 15px;
+    font-size: 0.9em;
+    background-color: #f9f7f3;
+  }
+
+  blockquote {
+    font-style: italic;
+    margin: 15px 0;
+    padding-left: 15px;
+    border-left: 3px solid #555;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>The Samurai Chronicle</h1>
+  <p>“Honour, Steel, and Shadows of the East” — October 23, 2025</p>
+</header>
+
+<main>
+  <article>
+    <img id="samuraiImage1" src="https://cdn.britannica.com/71/196871-050-B8665B11/Samurai-Armour-Kusakabe-Kimbei.jpg" alt="Samurai Armour - Kusakabe Kimbei" />
+    <h2>The Way of the Sword</h2>
+    <p>The samurai, warriors of feudal Japan, followed a strict moral and martial code known as <strong>Bushidō</strong> — “the way of the warrior.” Rooted in Zen Buddhism, Shintō, and Confucian ethics, Bushidō taught that honour and duty were greater than life itself.</p>
+    <p>Their sword, the <em>katana</em>, was the embodiment of their soul — a blade both beautiful and deadly, reflecting the discipline of its wielder.</p>
+    <blockquote>“The sword is the soul of the samurai. Those who neglect it are unworthy of life.” — Ancient Proverb</blockquote>
+    <p>Today, the image of the samurai endures as a symbol of discipline and mastery.</p>
+  </article>
+  
+  <article>
+  <img id="samuraiImage6" src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Seppuku-2.jpg/250px-Seppuku-2.jpg" alt="Samurai in Traditional Armor" />
+  <h2>Samurai in Popular Culture</h2>
+  <p>The image of the samurai has transcended history to become a staple in popular culture worldwide. Films, literature, and video games often depict the samurai as noble warriors, emphasizing their code of honour and skill.</p>
+  <p>Actors like Toshiro Mifune have immortalized samurai roles on screen, shaping global perceptions of these legendary warriors.</p>
+  <blockquote>“The samurai spirit lives on, inspiring courage and integrity across generations.”</blockquote>
+</article>
+
+  <article>
+    <img id="samuraiImage2" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3b_IvX8a5JBN5svlb7zKBxjGANX-1eX_Qnw&s" alt="Samurai Training" />
+    <h2>Masters of Discipline</h2>
+    <p>From an early age, samurai children were trained not only in combat but in the arts and philosophy. Their daily life balanced the sword and the scroll — strength and serenity.</p>
+    <p>They practiced <em>Zen meditation</em> to still the mind and perfect the body, believing that mastery of the self led to mastery in battle.</p>
+    <blockquote>“To die when one must die, to live rightly when one must live.” — Yamamoto Tsunetomo, <em>Hagakure</em></blockquote>
+  </article>
+
+  <article>
+    <img id="samuraiImage3" src="https://cdn11.bigcommerce.com/s-c7fd2/images/stencil/500x659/products/238/3911/BNR-RED-BLK-0-e1512503545389__23727.1564107484.jpg?c=2" alt="Samurai Flag" />
+    <h2>The Fall of the Warrior Class</h2>
+    <p>The Meiji Restoration of 1868 marked the decline of the samurai. As Japan modernized, the warrior class was dissolved, their swords banned, and their privileges stripped away.</p>
+    <p>Many resisted the changes, leading rebellions such as the Satsuma uprising led by Saigō Takamori — the last great samurai general.</p>
+    <blockquote>“The samurai may fade, but their shadow will forever stand over the heart of Japan.”</blockquote>
+  </article>
+
+  <article>
+    <img id="samuraiImage4" src="https://m.media-amazon.com/images/I/71cBTSLRA6L._AC_UF1000,1000_QL80_.jpg" alt="Samurai Calligraphy and Scroll" />
+    <h2>Art and Philosophy</h2>
+    <p>Beyond battle, samurai expressed their spirit through calligraphy, poetry, and ink painting. Each brushstroke was a reflection of their inner calm and focus.</p>
+    <p>The balance between art and war became their greatest legacy — proof that beauty and strength could coexist in perfect harmony.</p>
+  </article>
+
+  <article>
+    <img id="samuraiImage5" src="https://flipjapanguide.com/wp-content/uploads/2024/12/anna-saveleva-xe26dAzpfDA-unsplash-scaled.jpg" alt="Modern Kendo Practice" />
+    <h2>Legacy in the Modern World</h2>
+    <p>Today, Bushidō lives on through Japan’s martial arts — <em>kendō</em>, <em>iaidō</em>, and <em>karate-dō</em>. Their techniques carry the same spirit of respect and inner discipline once held by the samurai.</p>
+    <p>In modern Japan, the ethos of loyalty, humility, and perseverance remains central — echoing the code that shaped its warriors centuries ago.</p>
+  </article>
+</main>
+
+<!-- Overlay container for zooming -->
+<div id="imageOverlay" class="overlay">
+  <img id="overlayImage" src="" alt="Zoomed Samurai Image">
+</div>
+
+<footer>
+  <p>© 2025 The Samurai Chronicle — All Rights Reserved</p>
+</footer>
+
+<script>
+  const overlay = document.getElementById("imageOverlay");
+  const overlayImage = document.getElementById("overlayImage");
+
+  const images = document.querySelectorAll("main img");
+
+  images.forEach(img => {
+    img.addEventListener("click", () => {
+      overlay.style.display = "flex";
+      overlayImage.src = img.src;
+      overlayImage.alt = img.alt;
+    });
+  });
+
+  overlay.addEventListener("click", () => {
+    overlay.style.display = "none";
+  });
+</script>
+
+</body>
+</html>
